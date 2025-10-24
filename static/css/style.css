@@ -1,0 +1,21 @@
+body {
+  background: linear-gradient(to right, #eef2f3, #dfe9f3);
+  min-height: 100vh;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.btn-success {
+  font-weight: 500;
+  transition: transform 0.2s ease;
+}
+
+.btn-success:hover {
+  transform: scale(1.05);
+}
+
+h1 {
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
